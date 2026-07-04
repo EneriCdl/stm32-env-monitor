@@ -1,0 +1,27 @@
+{
+    "serial": {
+        "default_baud": 115200,
+        "timeout": 1.0,
+        "auto_reconnect": true,
+        "reconnect_interval": 3
+    },
+    "display": {
+        "max_points": 300,
+        "update_interval_ms": 100
+    },
+    "alert": {
+        "temp_high": 35.0,
+        "temp_low": 0.0,
+        "humi_high": 90.0,
+        "humi_low": 20.0,
+        "temp_spike": 5.0,
+        "humi_spike": 15.0,
+        "light_spike": 500,
+        "cooldown_seconds": 60,
+        "max_display": 3
+    },
+    "storage": {
+        "data_dir": "./data",
+        "flush_interval": 5
+    }
+}

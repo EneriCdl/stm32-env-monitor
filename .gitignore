@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Data files
+pc_app/data/
+pc_app/logs/
+
+# Backups
+backups/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keil5
+stm32/Objects/
+stm32/Listings/
+*.uvguix.*
+*.bak
+
+# Documents (keep markdown, exclude docx)
+文档/*.docx
+
+# Temporary files
+*.tmp
+*.log
