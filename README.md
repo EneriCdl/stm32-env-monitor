@@ -70,7 +70,7 @@
 ## 软件架构
 
 ```
-stm32环境监测/
+stm32-env-monitor/
 ├── stm32/                    # 下位机代码
 │   ├── User/
 │   │   ├── Src/              # 源文件
@@ -90,51 +90,30 @@ stm32环境监测/
 │   ├── alert_manager.py      # 告警管理
 │   ├── config.json           # 配置文件
 │   └── requirements.txt      # Python 依赖
-├── 文档/                     # 项目文档
-│   ├── 环境监测仪-完整操作手册.md
-│   ├── 面包板接线详细教程.md
-│   ├── 面包板接线v2-OLED蜂鸣器扩展.md
-│   └── 项目总结与后续方向.md
-└── README.md                 # 本文件
+└── README.md
 ```
 
 ## 快速开始
 
 ### 下位机（STM32）
 
-1. **环境准备**
-   - 安装 Keil5 (MDK-ARM)
-   - 安装 ST-Link 驱动
-
-2. **编译下载**
-   - 打开 `stm32/env_monitor.uvprojx`
-   - 按 F7 编译
-   - 按 F8 下载到 STM32
-
-3. **硬件连接**
-   - 参考 `文档/面包板接线详细教程.md`
+1. **环境准备**：安装 Keil5 (MDK-ARM) 和 ST-Link 驱动
+2. **编译下载**：打开 `stm32/env_monitor.uvprojx` → F7 编译 → F8 下载
+3. **硬件连接**：参考上方引脚分配表
 
 ### 上位机（Python）
 
-1. **安装依赖**
-   ```bash
-   cd pc_app
-   pip install -r requirements.txt
-   ```
+```bash
+cd pc_app
+pip install -r requirements.txt
+python main.py
+```
 
-2. **启动程序**
-   ```bash
-   python main.py
-   ```
-
-3. **使用说明**
-   - 选择串口（通常为 COM3 或 COM4）
-   - 点击"打开串口"开始接收数据
-   - 波形图实时显示温湿度和光照数据
+选择串口（通常为 COM3 或 COM4），点击"打开串口"即可接收数据。
 
 ## 串口协议
 
-STM32 每 2 秒发送一行 JSON 数据：
+STM32 每 2 秒发送一行 JSON：
 
 ```json
 {"temp":25.3,"humi":68.2,"light":85}
@@ -178,13 +157,6 @@ STM32 每 2 秒发送一行 JSON 数据：
 - [ ] SD 卡数据记录
 - [ ] 电池供电 + 低功耗模式
 - [ ] 更多传感器（BMP280、CCS811）
-- [ ] FPGA 化（Verilog 实现）
-
-## 项目文档
-
-- 📖 [环境监测仪-完整操作手册](文档/环境监测仪-完整操作手册.md)
-- 🔌 [面包板接线详细教程](文档/面包板接线详细教程.md)
-- 📊 [项目总结与后续方向](文档/项目总结与后续方向.md)
 
 ## 作者
 
