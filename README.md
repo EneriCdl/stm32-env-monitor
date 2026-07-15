@@ -15,7 +15,16 @@
 
 ## 实物照片
 
-![硬件实物照片](实物图.jpg)
+### 硬件连接（未上电）
+![硬件实物](实物图.jpg)
+
+### 运行状态 — OLED 显示
+![OLED 显示温度数据](picture/oled-on1.jpg)
+![OLED 显示湿度数据](picture/oled-on2.jpg)
+![OLED 显示系统状态](picture/oled-on3.jpg)
+
+### 运行状态 — Python 上位机实时波形
+![上位机实时波形](picture/wave.png)
 
 ## 功能特性
 
